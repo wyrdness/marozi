@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-02-13",
+    "repository": "https://github.com/wyrdness/marozi",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+  "phenomenon": {
+    "id": "marozi",
+    "name": "Marozi (Spotted Lion)",
+    "aliases": [],
+    "category": "CRYPTID",
+    "subcategory": "Felid Cryptid",
+    "tags": [
+      "hidden-biodiversity",
+      "montane-mysteries",
+      "cryptozoology"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "The Marozi, also known as the spotted lion or Aberdare lion, is a cryptid felid reported from the mountainous regions of East Africa, particularly Kenya.",
+      "full": "The Marozi, also known as the spotted lion or Aberdare lion, is a cryptid felid reported from the mountainous regions of East Africa, particularly Kenya. Described as a smaller lion with distinct spots or rosettes covering its tawny coat and a shorter, less developed mane than typical male lions, the Marozi has captured the imagination of cryptozoologists and wildlife enthusiasts since the early 20th century. While spotted lions were reported by multiple witnesses in the 1930s, including professional hunters and colonial administrators, no living specimen has ever been captured or scientifically verified. The existence of the Marozi raises fascinating questions about montane lion adaptations, possible hybrid populations, undiscovered subspecies, and the potential for large mammal species to remain elusive in remote mountain habitats."
+    },
+    "etymology": {
+      "origin": "East African (Kenya, Tanzania)",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
+    }
+  },
+  "classification": {
+    "taxonomy": {
+      "category": "CRYPTID",
+      "type": "Felid Cryptid",
+      "subtype": "Unknown",
+      "variant": "Unknown"
+    },
+    "related_phenomena": []
+  },
+  "characteristics": {
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
+    },
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
+  },
+  "distribution": {
+    "range": {
+      "description": "East African (Kenya, Tanzania)",
+      "continents": [],
+      "countries": [],
+      "regions": []
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
+    }
+  },
+  "history": {
+    "origins": {
+      "cultural_roots": "East African (Kenya, Tanzania)",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
+    },
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
+    }
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
+}
