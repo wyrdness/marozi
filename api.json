@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/marozi",
     "maintainers": [
       {
@@ -16,112 +16,308 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "marozi",
-    "name": "Marozi (Spotted Lion)",
-    "aliases": [],
-    "category": "CRYPTID",
-    "subcategory": "Felid Cryptid",
-    "tags": [
-      "hidden-biodiversity",
-      "montane-mysteries",
-      "cryptozoology"
+    "name": "Marozi",
+    "aliases": [
+      { "name": "Spotted Lion", "language": "English", "region": "East Africa" },
+      { "name": "Aberdare Lion", "language": "English", "region": "Kenya, Aberdare Mountains" },
+      { "name": "Marozi", "language": "Swahili", "region": "Kenya / Tanzania" },
+      { "name": "Ikimizi", "language": "Kinyarwanda", "region": "Rwanda" },
+      { "name": "Ntararago", "language": "Kinyarwanda", "region": "Rwanda" }
     ],
-    "status": "documented",
+    "category": "CRYPTID",
+    "subcategory": "Felid cryptid (mystery cat)",
+    "tags": [
+      "cryptid",
+      "felid",
+      "africa",
+      "kenya",
+      "montane",
+      "mystery-cat",
+      "lion",
+      "leopard-like-spots"
+    ],
+    "status": "historical",
     "description": {
-      "summary": "The Marozi, also known as the spotted lion or Aberdare lion, is a cryptid felid reported from the mountainous regions of East Africa, particularly Kenya.",
-      "full": "The Marozi, also known as the spotted lion or Aberdare lion, is a cryptid felid reported from the mountainous regions of East Africa, particularly Kenya. Described as a smaller lion with distinct spots or rosettes covering its tawny coat and a shorter, less developed mane than typical male lions, the Marozi has captured the imagination of cryptozoologists and wildlife enthusiasts since the early 20th century. While spotted lions were reported by multiple witnesses in the 1930s, including professional hunters and colonial administrators, no living specimen has ever been captured or scientifically verified. The existence of the Marozi raises fascinating questions about montane lion adaptations, possible hybrid populations, undiscovered subspecies, and the potential for large mammal species to remain elusive in remote mountain habitats."
+      "summary": "A reported small, highland-dwelling lion of East Africa with retained leopard-like spots into adulthood and a reduced or absent mane. Two specimens were shot in the Kenyan Aberdares in 1931 but no living example or accepted subspecies has been confirmed.",
+      "full": "The Marozi, also called the spotted lion or Aberdare lion, is a cryptid felid reported from the high-altitude forests of Kenya, particularly the Aberdare Range and surrounding montane areas at roughly 3,000–3,800 m (10,000–12,500 ft). Witnesses describe a smaller-bodied lion than the savanna form, retaining the rosette or 'jigsaw' spots that ordinary lion cubs lose in adulthood, with males sporting only a sparse, ruff-like mane. The best-known piece of physical evidence is the pair of skins and a skull collected by farmer Michael Trent in 1931 in the Aberdares; the skull was later examined at the Natural History Museum, London, where Reginald Innes Pocock published a description noting the unusual size and dentition. Subsequent reports were collected by hunters and colonial administrators (R. E. Dent, G. Hamilton-Snowball, Kenneth Gandar Dower's 1933 expedition). Mainstream zoology generally regards the Marozi as a small, montane ecotype of Panthera leo retaining juvenile pelage rather than a distinct species or subspecies; cryptozoologists have at times suggested a relict highland form or a natural lion–leopard hybrid."
     },
     "etymology": {
-      "origin": "East African (Kenya, Tanzania)",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Swahili / regional East African languages of the Kenyan highlands; the form 'marozi' is the term recorded by colonial-era hunters and naturalists in the early 20th century.",
+      "meaning": "A name used by local people for a spotted, mountain-dwelling lion-like cat distinguished from the lowland lion (simba) and the leopard (chui).",
+      "first_use": "Recorded in English-language zoological literature in the 1930s, following the 1931 Trent specimens"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "CRYPTID",
-      "type": "Felid Cryptid",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Mammal",
+      "subtype": "Felid (Pantherinae)",
+      "variant": "Possible montane Panthera leo ecotype"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "mngwa", "name": "Mngwa", "relationship": "similar", "description": "Tanzanian mystery cat reported in coastal villages" },
+      { "id": "nandi-bear", "name": "Nandi Bear", "relationship": "related", "description": "Another East African cryptid reported from the Kenyan highlands" },
+      { "id": "ntararago", "name": "Ikimizi / Ntararago", "relationship": "regional_variant", "description": "Spotted lion-like cat reported in the Virunga / Rwanda highlands" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 0.9, "max": 1.0, "unit": "meters", "confidence": "low" },
+      "weight": { "min": 70, "max": 140, "unit": "kilograms", "confidence": "low" },
+      "coloration": ["tawny base coat", "leopard-like rosettes / dark spots", "darker on the spine in some reports"],
+      "features": [
+        { "feature": "Adult-retained spots", "description": "Distinct rosette or jigsaw spotting on flanks and limbs that does not fade with maturity, unlike normal lion cub markings", "frequency": "always" },
+        { "feature": "Reduced mane", "description": "Adult males described with only a short ruff or no visible mane", "frequency": "common" },
+        { "feature": "Smaller body size", "description": "Reported as noticeably smaller than typical lowland lions; the 1931 Trent specimens measured around 2.4 m (8 ft) including tail", "frequency": "common" },
+        { "feature": "Highland adaptation", "description": "Encountered chiefly in cool montane forest and bamboo zone, not on savanna", "frequency": "common" }
+      ],
+      "morphology": "Lion-like felid with proportions consistent with Panthera leo but smaller, retaining juvenile-style spotting. The 1931 skull described by R. I. Pocock at the Natural History Museum, London, was within the lion size range but morphologically lion-like rather than leopard-like."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Pack-style hunting (reported)", "description": "Some accounts (e.g. Gandar Dower, 1933) describe multiple sets of tracks following ungulate herds", "frequency": "occasional", "evidence_level": "reported" },
+      { "ability": "Climbing in montane forest", "description": "Reports place the cat in dense forest and bamboo, suggesting climbing behaviour beyond typical lowland lion", "frequency": "occasional", "evidence_level": "reported" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "neutral",
+      "social_structure": "variable",
+      "habitat_preference": ["montane forest", "bamboo zone", "moorland edge", "high-altitude tussock grass"],
+      "diet": "Reported as carnivorous and consistent with lions: hoofed game (bushbuck, duiker), with anecdotal reports of taking livestock at high altitude",
+      "patterns": [
+        "Sightings concentrate in the 3,000–3,800 m (10,000–12,500 ft) elevation band",
+        "Sightings reportedly involve pairs or small groups rather than full prides"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "East African (Kenya, Tanzania)",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reports concentrated in the Kenyan central highlands — particularly the Aberdare Range, the Mau Escarpment edge, and the Kinangop Plateau — with neighbouring reports from highland Tanzania, Uganda, and the Virunga / Rwanda border (sometimes treated as the related ikimizi and ntararago).",
+      "continents": ["Africa"],
+      "countries": ["Kenya", "Tanzania", "Uganda", "Rwanda"],
+      "regions": [
+        "Aberdare Range",
+        "Kinangop Plateau",
+        "Mau Escarpment",
+        "Virunga Mountains"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Aberdare Range",
+        "location": {
+          "description": "High-elevation forest and moorland of the Aberdare Mountains",
+          "country": "Kenya",
+          "region": "Central Kenya",
+          "coordinates": { "latitude": -0.3833, "longitude": 36.7167 }
+        },
+        "peak_period": "1903–1933",
+        "notes": "Site of the Trent specimens (1931) and Gandar Dower's 1933 expedition"
+      },
+      {
+        "name": "Kinangop Plateau",
+        "location": {
+          "description": "High plateau on the eastern side of the Aberdares",
+          "country": "Kenya",
+          "region": "Nyandarua",
+          "coordinates": { "latitude": -0.7, "longitude": 36.6 }
+        },
+        "peak_period": "1930s",
+        "notes": "G. Hamilton-Snowball reported a pair at approximately 11,500 ft"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1903",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Reports attributed to Col. Richard Meinertzhagen of dark, rosette-marked lions in the Kenyan mountains"
+      },
+      "peak_activity_periods": [
+        { "period": "1930s", "description": "Trent specimens (1931), Gandar Dower expedition (1933), and active reporting by colonial hunters" }
+      ],
+      "seasonal_patterns": "Not established; reports do not indicate clear seasonality"
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "East African (Kenya, Tanzania)",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Names like marozi, ikimizi and ntararago indicate that highland communities of East Africa long distinguished a smaller, spotted, montane lion-like cat from the ordinary lion (simba) and the leopard (chui).",
+      "earliest_accounts": "Early 20th-century colonial-era reports in Kenya, with the 1903 Meinertzhagen mention often cited as the first European-language account.",
+      "folklore_connections": "Connected with the broader East African tradition of mystery cats (mngwa, nandi-bear) and to highland felid lore in the Virunga region."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1903", "event": "Col. Richard Meinertzhagen reports dark, rosette-marked lions in the Kenyan mountains", "significance": "Earliest cited European-language reference", "source": "Wikipedia, citing colonial-era game reports" },
+      { "date": "1931-01-01", "event": "Farmer Michael Trent shoots two spotted lions in the Aberdare Range at c. 10,000 ft (3,000 m); skins and a skull are preserved", "significance": "Only physical specimens directly attributed to the Marozi", "source": "Pocock, R. I. (1937), Field 169" },
+      { "date": "1933-01-01", "event": "Kenneth Gandar Dower leads an expedition into the Aberdares; reports three sets of spoor following game", "significance": "Earliest dedicated cryptozoological expedition for the marozi", "source": "Gandar Dower, K. (1937), The Spotted Lion" },
+      { "date": "1937-01-01", "event": "R. I. Pocock publishes a description of the Trent skull in The Field, treating it as a lion (Panthera leo) of unusual highland habitat", "significance": "Anchors the scientific framing of the marozi as a montane lion ecotype", "source": "Pocock, R. I. (1937), The Field" }
+    ],
+    "modern_era": "After the mid-20th century, marozi reports tapered off and the phenomenon is now treated as historical. Mainstream zoologists generally regard the surviving Trent skull as that of a small lion. Cryptozoological writers (Heuvelmans, Shuker) keep the case open as either a relict highland form, a hybrid, or a developmental variant retaining juvenile spots."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1903", "latest": "1950" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "marozi-sighting-1931-trent",
+        "name": "Trent specimens, Aberdare Range",
+        "date": { "value": "1931-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Aberdare Range at approximately 10,000 ft (3,000 m) elevation",
+          "country": "Kenya",
+          "region": "Aberdare Mountains",
+          "coordinates": { "latitude": -0.3833, "longitude": 36.7167, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Settler farmer (Michael Trent)"], "credibility_factors": ["Physical skins and skull preserved", "Skull examined at Natural History Museum, London"] },
+        "description": "Farmer Michael Trent shot a male and a female lion-like cat in the Aberdare Range at high altitude. The skins displayed pronounced spotting and reduced manes; the male skull was later examined and described in the British zoological press by R. I. Pocock.",
+        "evidence": ["Two skins", "Skull examined at the Natural History Museum, London"],
+        "credibility": { "rating": "medium", "factors": ["Physical specimens recovered", "Examined by a senior mammalogist"], "notes": "Mainstream zoologists treat the skull as a small Panthera leo retaining juvenile markings." },
+        "sources": ["Pocock, R. I. (1937), The Field", "Gandar Dower, K. (1937), The Spotted Lion"],
+        "featured": true
+      },
+      {
+        "id": "marozi-sighting-1933-gandar-dower",
+        "name": "Gandar Dower expedition, Aberdares",
+        "date": { "value": "1933-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Aberdare Range",
+          "country": "Kenya",
+          "region": "Aberdare Mountains",
+          "coordinates": { "latitude": -0.3833, "longitude": 36.7167, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Explorer (Kenneth Gandar Dower)"], "credibility_factors": ["Published expedition account"] },
+        "description": "Kenneth Gandar Dower led a dedicated expedition into the Aberdares searching for the marozi. The party reported finding three sets of tracks of an unidentified cat following a buffalo herd, but did not obtain a specimen.",
+        "evidence": ["Track reports"],
+        "credibility": { "rating": "low", "factors": ["No physical specimen", "Single expedition author"], "notes": "Foundational cryptozoological account of the marozi." },
+        "sources": ["Gandar Dower, K. (1937), The Spotted Lion"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
-    "physical": [],
+    "physical": [
+      {
+        "id": "marozi-evidence-trent-skull",
+        "type": "skull",
+        "name": "Trent skull (Aberdare Range)",
+        "date": "1931",
+        "description": "Skull of one of the two cats shot by Michael Trent in 1931, examined at the Natural History Museum, London.",
+        "location": "Natural History Museum, London (cited in 1937 publication)",
+        "status": "disputed",
+        "analysis": "R. I. Pocock described the skull as that of a lion (Panthera leo) of small but adult size; cryptozoologists have argued the spotting and reduced mane indicate a distinct highland form.",
+        "source": "Pocock, R. I. (1937), The Field 169"
+      },
+      {
+        "id": "marozi-evidence-trent-skins",
+        "type": "skins",
+        "name": "Trent skins",
+        "date": "1931",
+        "description": "Two skins (male and female) collected by Michael Trent in the Aberdares showing distinct rosette / jigsaw spots and a reduced mane on the male.",
+        "status": "disputed",
+        "analysis": "Cited by both mainstream zoologists (as small lions retaining juvenile pelage) and by cryptozoologists (as a distinct highland form).",
+        "source": "Gandar Dower, K. (1937), The Spotted Lion"
+      }
+    ],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [
+      {
+        "id": "marozi-evidence-gandar-dower-tracks",
+        "type": "tracks",
+        "name": "Gandar Dower expedition tracks",
+        "date": "1933",
+        "description": "Three sets of tracks reported by the 1933 Gandar Dower expedition in the Aberdares, said to follow a buffalo herd.",
+        "status": "unverified",
+        "analysis": "Reported only in the expedition's own narrative.",
+        "source": "Gandar Dower, K. (1937), The Spotted Lion"
+      }
+    ],
+    "documentary": []
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "Highland ecotype of Panthera leo",
+        "description": "The marozi is a small, montane population of the ordinary lion adapted to cool, forested high-altitude habitat, in which juvenile spotting is retained into adulthood and males develop reduced manes — a pattern consistent with mane reduction in cool, dense-cover environments.",
+        "proponents": ["Reginald Innes Pocock", "Charles Albert Walter Guggisberg"],
+        "evidence_cited": ["Trent skull morphology consistent with P. leo", "Mane reduction documented in other lion populations in dense habitat", "No skeletal characters distinguishing the specimens from lion"]
+      },
+      {
+        "name": "Distinct subspecies or relict highland form",
+        "description": "The marozi represents a separate, possibly relict highland felid distinct from lowland lions, with consistently retained spotting, smaller body size, and altitudinal habitat segregation.",
+        "proponents": ["Bernard Heuvelmans", "Karl Shuker"],
+        "evidence_cited": ["Consistency of witness accounts across Kenya, Uganda, and Rwanda", "Local distinction between marozi and simba in regional languages", "Persistence of juvenile spotting on adult Trent skins"]
+      },
+      {
+        "name": "Natural lion–leopard hybrid",
+        "description": "The marozi is a rare natural hybrid between a lion and a leopard, accounting for the lion-like build and leopard-like rosettes.",
+        "proponents": [],
+        "evidence_cited": ["Captive 'leopon' hybrids document that lion–leopard crosses are biologically possible"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Misidentification and developmental variation",
+        "description": "Marozi reports represent small, atypical lions whose juvenile spotting persisted into adulthood — a known if rare developmental variation — combined with sighting confusion in dense montane forest.",
+        "proponents": ["Charles Albert Walter Guggisberg"],
+        "evidence_cited": ["Persistence of juvenile spots is a known variation in P. leo", "No specimens have been recovered since the 1930s despite increased presence in the region"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
+      "traditions": [
+        "Highland communities of Kenya distinguish marozi from the lowland lion (simba) and the leopard (chui)",
+        "Related Kinyarwanda traditions of ikimizi and ntararago in the Virunga region"
+      ],
       "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "beliefs": "The marozi is generally not framed as a supernatural being; East African oral tradition treats it as a real but uncommon mountain cat."
     },
     "popular_culture": {
-      "literature": [],
+      "literature": [
+        "The Spotted Lion — Kenneth Gandar Dower (1937)",
+        "On the Track of Unknown Animals — Bernard Heuvelmans (1955; later eds. discuss the marozi)",
+        "Mystery Cats of the World — Karl Shuker (1989)"
+      ],
       "film_tv": [],
       "games": [],
+      "music": [],
       "other": []
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Reginald Innes Pocock", "affiliation": "Natural History Museum, London", "contribution": "Description of the Trent skull as a small, mane-reduced lion", "period": "1937" },
+      { "name": "Kenneth Gandar Dower", "affiliation": "Independent explorer", "contribution": "Led the 1933 Aberdares expedition; author of The Spotted Lion (1937)", "period": "1933–1937" },
+      { "name": "Bernard Heuvelmans", "affiliation": "Royal Belgian Institute of Natural Sciences (formerly)", "contribution": "Cryptozoological framing of the marozi as a possible distinct felid", "period": "1955–1990s" },
+      { "name": "Karl Shuker", "affiliation": "Independent (cryptozoology)", "contribution": "Modern review of the marozi case in Mystery Cats of the World", "period": "1989–present" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "No active scientific programme is dedicated to the marozi; the case is generally treated as a historical zoological curiosity within East African mammalogy."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "gandar-dower-1937", "type": "book", "title": "The Spotted Lion", "authors": ["Kenneth Gandar Dower"], "publication": "Heinemann", "date": "1937" },
+    { "id": "pocock-1937", "type": "article", "title": "The spotted lion", "authors": ["Reginald Innes Pocock"], "publication": "The Field", "date": "1937" },
+    { "id": "heuvelmans-1955", "type": "book", "title": "On the Track of Unknown Animals", "authors": ["Bernard Heuvelmans"], "publication": "Rupert Hart-Davis", "date": "1955" },
+    { "id": "shuker-1989", "type": "book", "title": "Mystery Cats of the World", "authors": ["Karl P. N. Shuker"], "publication": "Robert Hale", "date": "1989", "isbn": "978-0709034988" },
+    { "id": "wikipedia-marozi", "type": "website", "title": "Marozi", "url": "https://en.wikipedia.org/wiki/Marozi", "publication": "Wikipedia", "accessed": "2026-05-07" }
+  ]
 }
